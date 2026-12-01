@@ -1,5 +1,8 @@
 # Sistema de Inventario TecnoStock 
 
+Estudiante: Manuel Alexander Alarcón Millañir
+Repositorio de trabajo universidad
+
 Sistema web ligero para gestión de inventarios con PHP 8 (PDO), MySQL y Bootstrap 5.
 
 ## Estructura del Proyecto
