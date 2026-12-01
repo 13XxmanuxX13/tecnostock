@@ -1,4 +1,4 @@
-# Sistema de Inventario TecnoStock (v2.0)
+# Sistema de Inventario TecnoStock 
 
 Sistema web ligero para gestión de inventarios con PHP 8 (PDO), MySQL y Bootstrap 5.
 
