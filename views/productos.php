@@ -87,7 +87,7 @@ $productos = $stmt->fetchAll();
                             <td><strong class="col-codigo"><?= htmlspecialchars($p['codigo']) ?></strong></td>
                             <td class="col-nombre"><?= htmlspecialchars($p['nombre']) ?></td>
                             <td><?= htmlspecialchars($p['categoria']) ?></td>
-                            <td>$<?= number_format($p['precio'], 2) ?></td>
+                            <td>$<?= number_format($p['precio'], 0) ?></td>
                             <td>
                                 <strong><?= $p['stock_actual'] ?></strong>
                                 <?php if ($stockBajo): ?>
