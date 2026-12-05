@@ -23,7 +23,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $codigo       = trim($_POST['codigo'] ?? '');
     $nombre       = trim($_POST['nombre'] ?? '');
     $descripcion  = trim($_POST['descripcion'] ?? '');
-    $precio       = (float)($_POST['precio'] ?? 0);
+    $precio       = (int)round((float)($_POST['precio'] ?? 0));
     $stock_actual = (int)($_POST['stock_actual'] ?? 0);
     $stock_minimo = (int)($_POST['stock_minimo'] ?? 0);
     $id_categoria = (int)($_POST['id_categoria'] ?? 0);
@@ -74,7 +74,7 @@ $categorias = $pdo->query('SELECT * FROM categorias WHERE estado = "activo"')->f
     <div class="row">
         <div class="col-md-3 mb-3">
             <label class="form-label">Precio ($)</label>
-            <input type="number" step="0.01" min="0" name="precio" class="form-control" value="<?= $producto['precio'] ?>" required>
+            <input type="number" step="1" min="0" name="precio" class="form-control" value="<?= $producto['precio'] !== '' ? (int)round((float)$producto['precio']) : '' ?>" required>
             <div class="invalid-feedback">Ingrese un precio válido (>=0).</div>
         </div>
         <div class="col-md-3 mb-3">

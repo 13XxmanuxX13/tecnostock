@@ -97,7 +97,7 @@ $productos = $stmt->fetchAll();
                             <td><?= $p['stock_minimo'] ?></td>
                             <td>
                                 <a href="producto_form.php?id=<?= $p['id_producto'] ?>" class="btn btn-sm btn-warning">Editar</a>
-                                <a href="desactivar.php?id=<?= $p['id_producto'] ?>" class="btn btn-sm btn-danger" onclick="return confirm('¿Desactivar producto?')">Desactivar</a>
+                                <a href="eliminar.php?id=<?= $p['id_producto'] ?>" class="btn btn-sm btn-danger" onclick="return confirm('¿Eliminar producto?')">Eliminar</a>
                             </td>
                         </tr>
                     <?php endforeach; ?>

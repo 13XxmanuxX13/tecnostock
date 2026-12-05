@@ -81,8 +81,8 @@ require_once '../includes/header.php';
                         <?php if ($u['id_usuario'] != $_SESSION['usuario_id']): ?>
                             <a href="usuario_eliminar.php?id=<?= $u['id_usuario'] ?>" 
                                class="btn btn-sm btn-danger" 
-                               onclick="return confirm('¿Seguro que deseas desactivar/borrar este usuario?')">
-                               Desactivar/Borrar
+                               onclick="return confirm('¿Seguro que deseas eliminar este usuario?')">
+                               Eliminar
                             </a>
                         <?php else: ?>
                             <span class="text-muted small">Sesión Actual</span>
