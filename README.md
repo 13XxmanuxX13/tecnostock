@@ -11,3 +11,5 @@ Sistema web ligero para gestión de inventarios con PHP 8 (PDO), MySQL y Bootstr
 - `config/`: Conexión segura PDO a MySQL (`conexion.php`).
 - `includes/`: Componentes reutilizables (`header.php`, `footer.php`, `auth.php`).
 - `views/`: Vistas del sistema (`login.php`, `productos.php`, `movimientos.php`, `usuarios.php`, etc.).
+
+## Pagina web: http://localhost/tecnostock/views/login.php
