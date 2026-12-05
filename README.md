@@ -14,4 +14,4 @@ Sistema web ligero para gestión de inventarios con PHP 8 (PDO), MySQL y Bootstr
 
 ## Pagina web: http://localhost/tecnostock/views/login.php
 - correo: admin@tecnostock.com
-- contraseña: 1234
+- contraseña: admin123
